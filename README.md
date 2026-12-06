@@ -1,5 +1,7 @@
 # nginxy
 
+![nginxy architecture: proxy hosts from one source Nginx Proxy Manager instance are propagated to the target instances](docs/assets/images/nginx-architecture.jpeg)
+
 A Rust rewrite of [nginx-sync](https://github.com/Transparent-Systems/nginx-sync):
 it keeps the proxy host configuration of one source Nginx Proxy Manager (NPM)
 instance in step with one or more target instances.
