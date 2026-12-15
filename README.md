@@ -315,4 +315,4 @@ all targets.
 
 ### Author
 
-John Zoetebier - [aip.transparent.co.nz](http://aip.transparent.co.nz)
+John Zoetebier - [transparent.co.nz](http://transparent.co.nz)
